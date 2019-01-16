@@ -1,0 +1,2 @@
+1. solving a host of reinforcement learning problems, each focusing on a distinct feature of the sensorimotor stream
+2. overall objective is to maximise total performance across all these auxiliary tasks
